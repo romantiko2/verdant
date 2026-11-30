@@ -163,7 +163,14 @@ sequenceDiagram
    - This is the backend key.
    - The public/publishable key is not used by this integration.
 4. Create or copy a **webhook verification token**.
-   - In this project it is stored as `XENDIT_CALLBACK_TOKEN`.
+   - Xendit does not require this to be a key issued by Xendit; it is a shared secret you choose.
+   - Generate one locally with:
+     ```powershell
+     python -c "import secrets; print('whsec_local_verdant_' + secrets.token_hex(16))"
+     ```
+   - Paste the generated value into `.env` as `XENDIT_CALLBACK_TOKEN`.
+   - Paste the same value into the Xendit dashboard webhook verification token field.
+   - Never commit the actual token; `.env` is gitignored and `.env.example` contains only a placeholder.
 5. Register the webhook URL.
 
 For production/public hosting:

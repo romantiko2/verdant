@@ -48,7 +48,11 @@ See `XENDIT_PAYMENT.md` for the full implementation roadmap, code walkthrough, e
 In the Xendit dashboard:
 
 1. Use the sandbox secret key as `XENDIT_SECRET_KEY`.
-2. Create a webhook verification token and use it as `XENDIT_CALLBACK_TOKEN`.
+2. Create a webhook verification token. You can generate one locally:
+   ```powershell
+   python -c "import secrets; print('whsec_local_verdant_' + secrets.token_hex(16))"
+   ```
+   Use the same value as `XENDIT_CALLBACK_TOKEN` in `.env` and in the Xendit dashboard webhook verification token field.
 3. Set the webhook URL to a publicly reachable HTTPS URL:
 
 ```text
