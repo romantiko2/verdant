@@ -1,0 +1,21 @@
+# Reference only - the running stack is defined in docker-compose.yml.
+project_id = "verdant-local"
+
+[api]
+enabled = true
+port = 8000
+schemas = ["public"]
+extra_search_path = ["public", "extensions"]
+max_rows = 200
+
+[db]
+port = 5432
+shadow_port = 54320
+major_version = 17
+
+[auth]
+enabled = false
+
+[studio]
+enabled = true
+port = 3001

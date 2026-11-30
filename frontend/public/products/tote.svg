@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Canvas tote">
+  <rect width="800" height="600" fill="#f0fdf4"/>
+  <circle cx="400" cy="300" r="210" fill="#dcfce7"/>
+  <path d="M320 240v-40a80 80 0 0 1 160 0v40" fill="none" stroke="#166534" stroke-width="20"/>
+  <path d="M250 220h300l28 260H222z" fill="#22c55e"/>
+  <path d="M250 220h300l10 92H240z" fill="#4ade80"/>
+  <rect x="352" y="360" width="96" height="72" rx="12" fill="#dcfce7"/>
+  <path d="M400 376v40M380 396h40" stroke="#166534" stroke-width="8" stroke-linecap="round"/>
+</svg>

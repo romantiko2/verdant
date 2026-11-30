@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Steel bottle">
+  <rect width="800" height="600" fill="#f0fdf4"/>
+  <circle cx="400" cy="300" r="210" fill="#dcfce7"/>
+  <rect x="350" y="110" width="100" height="46" rx="14" fill="#166534"/>
+  <rect x="330" y="150" width="140" height="58" rx="18" fill="#14532d"/>
+  <rect x="306" y="200" width="188" height="280" rx="58" fill="#22c55e"/>
+  <rect x="330" y="224" width="36" height="232" rx="18" fill="#86efac" opacity=".7"/>
+  <rect x="372" y="268" width="56" height="56" rx="14" fill="#ecfdf5" stroke="#166534" stroke-width="6"/>
+  <path d="M400 282v28M386 296h28" stroke="#166534" stroke-width="6" stroke-linecap="round"/>
+</svg>

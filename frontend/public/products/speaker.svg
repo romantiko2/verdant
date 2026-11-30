@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" role="img" aria-label="Pocket speaker">
+  <rect width="800" height="600" fill="#f0fdf4"/>
+  <circle cx="400" cy="300" r="210" fill="#dcfce7"/>
+  <rect x="260" y="150" width="280" height="300" rx="64" fill="#15803d"/>
+  <rect x="284" y="174" width="232" height="252" rx="48" fill="#22c55e"/>
+  <circle cx="400" cy="300" r="88" fill="#14532d"/>
+  <circle cx="400" cy="300" r="54" fill="#86efac"/>
+  <circle cx="400" cy="300" r="18" fill="#166534"/>
+  <rect x="330" y="210" width="140" height="12" rx="6" fill="#bbf7d0" opacity=".8"/>
+</svg>
